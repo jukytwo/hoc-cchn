@@ -1,4 +1,4 @@
-const V = "hoc-cchn-20261219112002", ND = "hoc-cchn-noidung";
+const V = "hoc-cchn-20261219114253", ND = "hoc-cchn-noidung";
 const PF = ["BCTC-1f681be30ce1.r", "BCTC-808b3e2f0e65.z", "BL-867fd80bfed2.r", "BL-fc9976fc8501.z", "CB-e36fcd7d5b9f.r", "CB-fb2b19376889.z", "MG-49dd64d226bd.z", "MG-5b7740d4e244.r", "PL-9f4fbbaddb55.r", "PL-a8d8afbf0e98.z", "PS-bcc94c8bdc49.z", "PS-e1124391fc09.r", "PT-68ae4981432b.z", "PT-cc7011185812.r", "QLQ-3bc5e26be7b3.r", "QLQ-59b61d937bf5.z", "common-375605f055d1.z", "common-ac039169997a.r", "free-538f719f72bb.r", "free-b58daf04ecb5.z"];
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())) });
