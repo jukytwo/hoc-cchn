@@ -1,5 +1,5 @@
-const V = "hoc-cchn-20261224190512", ND = "hoc-cchn-noidung", NG = "hoc-cchn-nghe";
-const PF = ["BCTC-0cc3b41d0ac3.z", "BCTC-6b477807d482.r", "BL-be47818f49bf.r", "BL-cd4cbe8477a3.z", "CB-0e487293d1be.z", "CB-20c43e8d3048.r", "MG-c217f11231e9.r", "MG-e8e2eed9568c.z", "PL-a6c283582a66.r", "PL-b6aeacd8ef22.z", "PS-045dda168952.z", "PS-d6a0d2227f2c.r", "PT-d9fc6c37c98c.r", "PT-e34e1e9fd799.z", "QLQ-4e65612ee991.z", "QLQ-b4f11f1bf10d.r", "common-963f9921646a.z", "common-f35ead731939.r", "free-351179c32f77.z", "free-f74e51ea979d.r"];
+const V = "hoc-cchn-20261225142840", ND = "hoc-cchn-noidung", NG = "hoc-cchn-nghe";
+const PF = ["BCTC-640b691e46c4.r", "BCTC-9c0f0129fa15.z", "BL-1af07c3eac6f.z", "BL-c50f8cece660.r", "CB-3e7e3910d352.r", "CB-b0c216dc459b.z", "MG-8a3036937e7b.r", "MG-8f40a7aa9e8f.z", "PL-4bc2335f1c54.r", "PL-e89e5872f61c.z", "PS-01864ecc3d7b.r", "PS-52c608f4b965.z", "PT-d695db5e2528.z", "PT-ec85c48a2d5b.r", "QLQ-960f752d8187.r", "QLQ-a1421beaaede.z", "common-963f9921646a.z", "common-f35ead731939.r", "free-4c231e26169e.z", "free-56381e6a0d33.r"];
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())) });
 const GOC = new URL(self.registration.scope).pathname, laNghe = p => p.includes("/audio/") && p.endsWith(".bin");
